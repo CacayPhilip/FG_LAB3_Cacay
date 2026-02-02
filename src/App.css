@@ -1,0 +1,75 @@
+.app {
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+    width: 100%;
+}
+
+.header {
+    background-color: #c5c6ca;
+    padding: 20px;
+    color: rgb(0, 0, 0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.student-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.students {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.students h3 {
+    margin: 0 0 10px 0;
+    color: #000;
+}
+
+.students p {
+    margin: 5px 0;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.custom-button {
+    background-color: lightgrey;
+    border: none;
+    color: black;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.footer {
+    background-color: #c5c6ca;
+    text-align: center;
+    margin-top: auto;
+}
